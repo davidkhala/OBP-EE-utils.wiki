@@ -4,11 +4,13 @@
 1. In the console login to the VM with `oracle:Welcome1`, you must change the password for the first time
     - my new password: `OBPEE4U`
 1. then run the following commands:
-```
-cd /etc/sysconfig/network-scripts/
-sudo mv ifcfg-enp0s3 ifcfg-eth0
-sudo sed -i 's/enp0s3/eth0/g' ifcfg-eth0
-```
+    ```
+    cd /etc/sysconfig/network-scripts/
+    sudo mv ifcfg-enp0s3 ifcfg-eth0
+    sudo sed -i 's/enp0s3/eth0/g' ifcfg-eth0
+    ```
 1. Reboot the VM from Instance Details in OCI console.
 1. access it by `ssh oracle@<ip>` along with your new password
+
+
 
