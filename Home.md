@@ -5,18 +5,14 @@ Welcome to the OBP-EE-utils wiki!
 - All repository files under `/etc/yum.repos.d` is disabled (preventing accidental yum update)
 - Pop up title `Create Instance` -> Section `Cluster Configuration` -> `Platform Host` cannot be `localhost`
     - it have to use FQDNs, like Internal FQDN on OCI instance details
-## Version map
-|release | base OS | 
-| ---- | ---- | 
-| 21.1.2 | Oracle Linux 7.7| 
-## on-prem hypervisor
-- VM and host datetime must be sync
-- Cannot be run on more than 1 CPU core 
-
 
 
 
 ## Compatibility
+|release | base OS | 
+| ---- | ---- | 
+| 19 | Oracle Linux 7.9 | 
+| 21.1.2 | Oracle Linux 7.7| 
 - Hardware
   - 4 CPUs, 16GB memory, 500GB storage
 - Virtual Machine Hosting Software
@@ -25,7 +21,8 @@ Welcome to the OBP-EE-utils wiki!
   - VMWare Workstation
   - VMWare ESXi v6.7+
 - If OS is Microsoft Windows, please disable Hyper-V
-
+- VM and host datetime must be sync
+- [BUG][19r] Cannot be run on more than 1 CPU core 
 ## Best practice for production usage
 - Authentication server
   - OpenLDAP 2.4.44+
