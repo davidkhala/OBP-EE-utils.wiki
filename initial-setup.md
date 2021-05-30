@@ -13,7 +13,7 @@
 
 1. access it by `ssh oracle@<ip>` along with your new password
 
-**Note**: you need to use the Internal FQDN (from instance details in OCI console) as the hostname when creating OBPEE instance. But you should use the public IP address when trying to access the VMs from outside of the OCI VCN, e.g. from your laptop or a lab machine
+**Note**: you need to use the Internal FQDN (shown in instance details page of OCI console) as the hostname when creating OBPEE instance. But you should use the public IP address when trying to access the VMs from outside of the OCI VCN, e.g. from your laptop or a lab machine
 
 
 
