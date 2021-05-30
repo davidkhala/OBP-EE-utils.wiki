@@ -29,7 +29,10 @@
 
 ## Options
 - Install Oracle Cloud Agent for Oracle Linux 7  
-    `curl -O https://objectstorage.us-phoenix-1.oraclecloud.com/p/bODnDvYc9zCwrZyN-xv7QVcaQW84O_3kf_VGXKJzkYH4DUNmc_UM9xD8Eq1EkCpA/n/imagegen/b/agents/o/oracle-cloud-agent-1.10.0-4792.el7.x86_64.rpm -v`
+    ```
+    curl -O https://objectstorage.us-phoenix-1.oraclecloud.com/p/bODnDvYc9zCwrZyN-xv7QVcaQW84O_3kf_VGXKJzkYH4DUNmc_UM9xD8Eq1EkCpA/n/imagegen/b/agents/o/oracle-cloud-agent-1.10.0-4792.el7.x86_64.rpm -v
+    sudo yum install -y ./oracle-cloud-agent-1.10.0-4792.el7.x86_64.rpm
+    ```
 
 
 
