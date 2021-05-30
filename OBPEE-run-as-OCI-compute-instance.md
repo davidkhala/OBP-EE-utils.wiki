@@ -7,7 +7,7 @@
       - Allow all protocols from all sources (0.0.0.0/0) in Ingress Rules &
       - Allow all protocols to all destinations (0.0.0.0/0) in Egress Rules
 1. Create VM from the prepared of Custom Images 
-  - Suggested compute shape: 4 OCPUs, 16GB memory
+  - Suggested compute shape:** 4 OCPUs**, 16GB memory
 
 ## Configure VM Network to Allow Direct SSH
 
