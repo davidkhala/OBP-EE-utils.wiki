@@ -9,6 +9,6 @@ cd /etc/sysconfig/network-scripts/
 sudo mv ifcfg-enp0s3 ifcfg-eth0
 sudo sed -i 's/enp0s3/eth0/g' ifcfg-eth0
 ```
-1. Then Reboot the VM from Instance Details in OCI console.
+1. Reboot the VM from Instance Details in OCI console.
+1. access it by `ssh oracle@<ip>` along with your new password
 
-> Tips: you can create a custom image from this VM and use the new image for future VM creation so that you don't need to repeat this step for each VM.
