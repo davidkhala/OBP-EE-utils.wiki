@@ -3,6 +3,9 @@
 1. Create Custom Images from Object Storage
 1. Create and Configure Network
     - **Note**: Do NOT use 10.0.0.0/24 as the CIDR for the subnet because it is already used by docker swarm overlay network bcsnetwork in OBPEE VM. Suggest using 10.0.1.0/24
+    - For dev/test environment, configure the Security List of the Subnet to:
+      - Allow all protocols from all sources (0.0.0.0/0) in Ingress Rules &
+      - Allow all protocols to all destinations (0.0.0.0/0) in Egress Rules
 1. Create VM from the prepared of Custom Images 
 
 ## Configure VM Network to Allow Direct SSH
