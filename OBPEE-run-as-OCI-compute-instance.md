@@ -1,6 +1,14 @@
+## Prepare instance
+1. Upload OBPEE VM image (.ova file) to OCI Object Storage
+1. Create Custom Images from Object Storage
+1. Create and Configure Network
+    - **Note**: Do NOT use 10.0.0.0/24 as the CIDR for the subnet because it is already used by docker swarm overlay network bcsnetwork in OBPEE VM. Suggest using 10.0.1.0/24
+1. Create VM from the prepared of Custom Images 
+
 ## Configure VM Network to Allow Direct SSH
 
-1. Create a instance Console Connection, copy the CONNECTION STRING and run it in your terminal to attach to the serial console.
+1. Create a instance Console Connection, copy the CONNECTION STRING. **Note**: if you have standalone private key file, modify your copied connection string in this way:
+   > ssh **-i path-to-your-private.key** -o ProxyCommand='ssh **-i path-to-your-private.key** -W %h:%p -p 443 ocid1.instanceconsoleconnection...@instance-console...oraclecloud.com' ocid1.instance...
 1. In the console login to the VM with `oracle:Welcome1`, you must change the password for the first time
     - my new password: `OBPEE4U`
 1. then run the following commands together with a reboot instruction in the end
