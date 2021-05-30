@@ -25,7 +25,11 @@
 
 1. access it by `ssh oracle@<ip>` along with your new password
 
-**Note**: you need to use the Internal FQDN (shown in instance details page of OCI console) as the hostname when creating OBPEE instance. But you should use the public IP address when trying to access the VMs from outside of the OCI VCN, e.g. from your laptop or a lab machine
+**Note**: you need to use the Internal FQDN (shown in instance details page of OCI console) as the hostname when creating OBPEE instance. 
+
+## Options
+- Install Oracle Cloud Agent
+    > curl -O https://objectstorage.us-phoenix-1.oraclecloud.com/p/bODnDvYc9zCwrZyN-xv7QVcaQW84O_3kf_VGXKJzkYH4DUNmc_UM9xD8Eq1EkCpA/n/imagegen/b/agents/o/oracle-cloud-agent-1.10.0-4792.el7.x86_64.rpm -v
 
 
 
