@@ -1,2 +1,2 @@
-## Logs
-- Control panel: `/u01/blockchain/cp/logs`
+## Logs Directory
+- Control panel: `/u01/blockchain/cp/logs/`
