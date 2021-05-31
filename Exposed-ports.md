@@ -7,4 +7,5 @@
 - `7070`      : Control plane UI (http) 
 - `7443`      : Control plane UI (https) 
 - `8080`      : Component manager
+- `10000`     : Service Console
 
