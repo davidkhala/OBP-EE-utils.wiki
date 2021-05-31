@@ -29,14 +29,4 @@ Welcome to the OBP-EE-utils wiki!
   - Oracle Internet/Unified Directory 12.2.1+
   - Microsoft Active Directory with a single domain (2016 server or later)
 - An external TCP load balancer
-## Exposed ports
-- `22`        : ssh
-- `389`,`636` : local LDAP server
-- `443`       : Docker Registry?
-- `2375`      : Docker Daemon
-- `2377`,`7946`: Docker Swarm
-- `7070`      : Control plane UI (http) 
-- `7443`      : Control plane UI (https) 
-- `8080`      : Component manager
-- `10000-10200`: load balancer for containers (peer, orderer)
 
