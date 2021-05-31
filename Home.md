@@ -11,7 +11,7 @@ Welcome to the OBP-EE-utils wiki!
 ## Compatibility
 |release | base OS | 
 | ---- | ---- | 
-| 19 | Oracle Linux 7.9 | 
+| 19.3 | Oracle Linux 7.9 | 
 | 21.1.2 | Oracle Linux 7.7| 
 - Hardware
   - 4 CPUs, 16GB memory, 500GB storage
