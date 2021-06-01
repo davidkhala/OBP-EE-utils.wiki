@@ -5,6 +5,7 @@ Welcome to the OBP-EE-utils wiki!
 - All repository files under `/etc/yum.repos.d` is disabled (preventing accidental yum update)
 - Pop up title `Create Instance` -> Section `Cluster Configuration` -> `Platform Host` cannot be `localhost`
     - it have to use FQDNs, like Internal FQDN on OCI instance details
+- You can only setup 1 instance per `Platform Host`
 
 
 
